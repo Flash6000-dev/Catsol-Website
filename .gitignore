@@ -25,3 +25,6 @@ build/
 *.log
 .DS_Store
 Thumbs.db
+
+# keep the README (the *.md rule above is for internal notes)
+!README.md
